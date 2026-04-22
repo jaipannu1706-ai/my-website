@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Techbox Innovation</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none"><rect width="44" height="44" rx="8" fill="#E41B1B"/><rect x="8" y="8" width="12" height="12" fill="white"/><rect x="24" y="8" width="12" height="12" fill="white" opacity="0.5"/><rect x="8" y="24" width="12" height="12" fill="white" opacity="0.5"/><rect x="24" y="24" width="12" height="12" fill="white"/><rect x="13" y="13" width="18" height="18" fill="#E41B1B"/><text x="22" y="25" font-family="Arial Black" font-size="9" fill="white" text-anchor="middle" font-weight="900">TB</text></svg>
+      <span class="logo-text">Techbox<span class="logo-accent">Innovation</span></span>
+    </a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li class="dropdown">
+        <a href="#" class="nav-link dropdown-toggle">Services <span class="arrow">▾</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="web-development.html">🌐 Web Development</a></li>
+          <li><a href="seo.html">📈 SEO</a></li>
+          <li><a href="graphic-design.html">🎨 Graphic Design</a></li>
+          <li><a href="paid-ads.html">💰 Paid Ads</a></li>
+          <li><a href="ai-automation.html">🤖 AI Automation</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get Started →</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- CONTACT PAGE -->
+<main class="contact-page" style="background: var(--black);">
+  <div class="contact-grid">
+
+    <!-- LEFT: INFO -->
+    <div class="contact-info reveal">
+      <p class="section-tag">Let's Talk</p>
+      <h1>We'd Love to <span class="red">Hear From</span> You</h1>
+      <p>Whether you've got a detailed brief or just an idea scribbled on a napkin — we're ready to listen. Tell us where you are and where you want to be. We'll figure out the rest together.</p>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📧</div>
+        <div class="contact-detail-text">
+          <strong>Email Us</strong>
+          <span><a href="mailto:Jaipannu1706@gmail.com" style="color: var(--red);">Jaipannu1706@gmail.com</a></span>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div class="contact-detail-text">
+          <strong>Call Us</strong>
+          <span><a href="tel:+911234567890" style="color: rgba(255,255,255,0.5);">+91 123 456 7890</a></span>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div class="contact-detail-text">
+          <strong>Based In</strong>
+          <span>India — Serving Globally</span>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">⏰</div>
+        <div class="contact-detail-text">
+          <strong>Working Hours</strong>
+          <span>Mon–Sat: 9 AM – 7 PM IST</span>
+        </div>
+      </div>
+
+      <div style="margin-top: 40px; padding: 24px; background: rgba(228,27,27,0.08); border: 1px solid rgba(228,27,27,0.2); border-radius: 12px;">
+        <p style="font-weight: 700; margin-bottom: 8px;">⚡ Fast Response Guarantee</p>
+        <p style="color: rgba(255,255,255,0.6); font-size: 0.88rem;">We respond to every inquiry within 24 hours — usually much sooner. Your time matters.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: FORM -->
+    <div class="contact-form-wrapper reveal" data-delay="100">
+      <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 8px;">Start Your Project</h2>
+      <p style="color: rgba(255,255,255,0.5); font-size: 0.88rem; margin-bottom: 28px;">Fill in the details below — the more you share, the better we can help.</p>
+
+      <!-- STEP INDICATORS -->
+      <div class="form-steps">
+        <button class="form-step-btn active" type="button">1. You</button>
+        <button class="form-step-btn" type="button">2. Project</button>
+        <button class="form-step-btn" type="button">3. Details</button>
+      </div>
+
+      <form id="contactForm" novalidate>
+
+        <!-- STEP 1: Personal Info -->
+        <div class="form-slide active" id="step1">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX">
+            </div>
+            <div class="form-group">
+              <label for="company">Company / Brand</label>
+              <input type="text" id="company" name="company" placeholder="Your company name">
+            </div>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn-form-next">Next: Your Project →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Services -->
+        <div class="form-slide" id="step2">
+          <div class="form-group">
+            <label>Services Needed *</label>
+            <div class="service-checkboxes">
+              <label class="service-checkbox-label"><input type="checkbox" name="services" value="Web Development"> 🌐 Web Development</label>
+              <label class="service-checkbox-label"><input type="checkbox" name="services" value="SEO"> 📈 SEO</label>
+              <label class="service-checkbox-label"><input type="checkbox" name="services" value="Graphic Design"> 🎨 Graphic Design</label>
+              <label class="service-checkbox-label"><input type="checkbox" name="services" value="Paid Ads"> 💰 Paid Ads</label>
+              <label class="service-checkbox-label"><input type="checkbox" name="services" value="AI Automation"> 🤖 AI Automation</label>
+              <label class="service-checkbox-label"><input type="checkbox" name="services" value="Full Package"> ⚡ Full Package</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="budget">Estimated Budget</label>
+              <select id="budget" name="budget">
+                <option value="">Select budget range</option>
+                <option value="Under ₹25,000">Under ₹25,000</option>
+                <option value="₹25,000 – ₹75,000">₹25,000 – ₹75,000</option>
+                <option value="₹75,000 – ₹2,00,000">₹75,000 – ₹2,00,000</option>
+                <option value="₹2,00,000+">₹2,00,000+</option>
+                <option value="Let's Discuss">Let's Discuss</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="timeline">Project Timeline</label>
+              <select id="timeline" name="timeline">
+                <option value="">Select timeline</option>
+                <option value="ASAP">ASAP</option>
+                <option value="1–2 Weeks">1–2 Weeks</option>
+                <option value="1 Month">1 Month</option>
+                <option value="2–3 Months">2–3 Months</option>
+                <option value="Flexible">Flexible</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn-form-prev">← Back</button>
+            <button type="button" class="btn-form-next">Next: Final Details →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Message -->
+        <div class="form-slide" id="step3">
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project *</label>
+            <textarea id="message" name="message" placeholder="Describe your project, goals, and any specific requirements. The more detail, the better we can help you..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="hearAbout">How Did You Hear About Us?</label>
+            <select id="hearAbout" name="hearAbout">
+              <option value="">Select an option</option>
+              <option value="Google Search">Google Search</option>
+              <option value="Social Media">Social Media</option>
+              <option value="Referral">Referral from someone</option>
+              <option value="LinkedIn">LinkedIn</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn-form-prev">← Back</button>
+          </div>
+          <button type="submit" class="btn-form-submit">🚀 Send My Project Brief</button>
+          <p style="text-align:center; color: rgba(255,255,255,0.35); font-size: 0.78rem; margin-top: 12px;">Your details are sent securely to Jaipannu1706@gmail.com</p>
+        </div>
+
+      </form>
+
+      <!-- SUCCESS MESSAGE -->
+      <div id="successMsg" class="success-msg">
+        <div class="success-icon">🎉</div>
+        <h3>Message Sent!</h3>
+        <p>Thank you for reaching out. We've received your project brief and will get back to you within 24 hours. Let's build something amazing together!</p>
+        <a href="index.html" class="btn-primary" style="margin-top: 24px; display: inline-block;">Back to Home →</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <p>© 2024 Techbox Innovation. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
